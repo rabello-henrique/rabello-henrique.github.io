@@ -2,10 +2,14 @@
 document.getElementById("ano").textContent = new Date().getFullYear();
 
 // Tema claro/escuro
-document.querySelector(".theme-toggle").addEventListener("click", () => {
+const botaoTema = document.querySelector(".theme-toggle");
+const marcarTema = () => botaoTema.setAttribute("aria-checked", document.documentElement.dataset.theme === "dark");
+marcarTema();
+botaoTema.addEventListener("click", () => {
   const novo = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = novo;
   localStorage.setItem("tema", novo);
+  marcarTema();
 });
 
 // Vídeo do YouTube: só carrega o player ao clicar
