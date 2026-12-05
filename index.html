@@ -205,6 +205,47 @@
 
     <article class="report">
       <div class="report-body">
+        <div class="tags"><span>Excel / VBA</span><span>Sistema de gestão</span><span>Financeiro</span><span>WhatsApp</span></div>
+        <h3>SG-A · Sistema de Gestão para escritório de advocacia</h3>
+        <p class="report-lead">
+          Feito para a secretária e os sócios fazerem o financeiro do escritório num só lugar, sem precisar saber Excel.
+          Do cadastro do cliente ao recebimento da última parcela, cada tela guia o próximo passo, e a cobrança sai pronta
+          no WhatsApp. Os dados alimentam o Painel Financeiro em Power BI.
+        </p>
+        <div class="report-cols">
+          <div>
+            <h4>O que o sistema faz</h4>
+            <ul>
+              <li><strong>Cadastros:</strong> clientes, fornecedores, equipe e processos. CPF/CNPJ é validado (inclusive o CNPJ alfanumérico), o endereço é preenchido pelo CEP e cada processo tem área, subárea e tipo de ação em cascata.</li>
+              <li><strong>Honorários e parcelas:</strong> a pessoa informa valor, entrada e nº de parcelas, confere a prévia e o sistema gera os vencimentos, levando para o próximo dia útil os que caem em fim de semana ou feriado.</li>
+              <li><strong>Recebimentos:</strong> baixa em ordem, com multa/juros, desconto, pagamento parcial e estorno. A situação de cada parcela (vencida, vence na semana, paga…) é atualizada sozinha e pode ser filtrada por botões coloridos.</li>
+              <li><strong>Cobranças:</strong> um duplo clique na parcela vencida abre o WhatsApp com uma mensagem cordial já pronta. A resposta do cliente ("já pagou", "vai pagar dia X"…) fica registrada no histórico de cobranças.</li>
+              <li><strong>Contas a pagar:</strong> despesas parceladas, plano de contas (fixo, variável, não operacional) e um resumo das contas da semana enviado ao sócio pelo WhatsApp.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Destaques técnicos</h4>
+            <ul>
+              <li>Modelo de dados em estrela (tabelas dim_/ft_) pensado desde o início para ser lido pelo Power BI.</li>
+              <li>Login com perfis de acesso e senha guardada como hash SHA-256 com sal, escrito em VBA puro.</li>
+              <li>Interface própria: guia única no ribbon, formulários com tema claro/escuro, atalhos (Ctrl+S, Esc) e as tabelas protegidas contra edição direta.</li>
+              <li>Entregue como um .exe com tela de abertura e atualização de versão que preserva os dados do cliente.</li>
+            </ul>
+          </div>
+        </div>
+        <a class="link-arrow" target="_blank" rel="noopener" href="https://youtu.be/ZXYQgAUFuao">Assistir no YouTube
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="report-video">
+        <button class="yt" data-id="ZXYQgAUFuao" aria-label="Reproduzir vídeo: SG-A, Sistema de Gestão para escritório de advocacia">
+          <img src="https://i.ytimg.com/vi/ZXYQgAUFuao/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+    </article>
+
+    <article class="report">
+      <div class="report-body">
         <div class="tags"><span>RH</span><span>Indústria</span><span>API</span><span>Parâmetros de campo</span></div>
         <h3>Indicadores de Recursos Humanos · Indústria</h3>
         <p class="report-lead">
@@ -338,11 +379,6 @@
 
     <h3 class="sub-title">Outros projetos</h3>
     <div class="cards">
-      <article class="card">
-        <div class="tags"><span>Excel / VBA</span><span>Sistema de gestão</span></div>
-        <h3>SG-A · Sistema de Gestão para Advocacia</h3>
-        <p>Sistema em Excel e VBA com cadastros, contratos, contas a receber e a pagar, com formulários e menu próprio. É a fonte de dados do Painel Financeiro.</p>
-      </article>
       <article class="card">
         <div class="tags"><span>Power BI</span><span>API REST</span><span>Governança</span></div>
         <h3>Governança Power BI</h3>
