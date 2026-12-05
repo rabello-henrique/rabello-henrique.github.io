@@ -1,6 +1,13 @@
 // Ano no rodapé
 document.getElementById("ano").textContent = new Date().getFullYear();
 
+// Tema claro/escuro
+document.querySelector(".theme-toggle").addEventListener("click", () => {
+  const novo = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = novo;
+  localStorage.setItem("tema", novo);
+});
+
 // Vídeo do YouTube: só carrega o player ao clicar
 document.querySelectorAll(".yt").forEach((btn) => {
   btn.addEventListener("click", () => {
