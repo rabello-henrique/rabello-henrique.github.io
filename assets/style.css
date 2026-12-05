@@ -123,6 +123,7 @@ p { margin: 0; }
 .report-body { padding: 28px; display: flex; flex-direction: column; gap: 14px; }
 .report-body h3 { font-size: 24px; }
 .report-lead { font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 820px; }
+.report-lead a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .report-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 40px; }
 .report-cols h4 { margin: 8px 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .report-cols ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; color: var(--muted); }
