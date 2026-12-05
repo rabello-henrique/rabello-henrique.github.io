@@ -16,6 +16,17 @@ document.querySelectorAll(".yt").forEach((btn) => {
   });
 });
 
+// Relatórios Power BI: só carregam ao clicar
+document.querySelectorAll(".pbi-facade").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const iframe = document.createElement("iframe");
+    iframe.src = btn.dataset.src;
+    iframe.title = btn.dataset.title;
+    iframe.allowFullscreen = true;
+    btn.replaceWith(iframe);
+  });
+});
+
 // Visualizador de certificado
 const viewer = document.getElementById("viewer");
 const viewerImg = viewer.querySelector("img");
