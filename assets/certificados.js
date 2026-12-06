@@ -67,6 +67,10 @@ const CERTIFICADOS = [
     imagem: "certificados/home-assistant.jpg" },
 
   // ---- Fiscal ----
+  { titulo: "MBA em Gestão Fiscal e Tributária (410h)", instituicao: "CONFEB / Live University", data: "2019", grupo: "fiscal",
+    imagem: "certificados/mba-gestao-fiscal-confeb.jpg" },
+  { titulo: "Bacharelado em Ciências Contábeis", instituicao: "UNOESC", data: "Abr 2017", grupo: "fiscal",
+    imagem: "certificados/unoesc-ciencias-contabeis.jpg" },
   { titulo: "CEII: Especialização em Tributos Indiretos (48h)", instituicao: "CONFEB / Live University", data: "Out 2018", grupo: "fiscal",
     imagem: "certificados/ceii-confeb.jpg" },
   { titulo: "Congresso Nacional de Inteligência Fiscal e SPED (CONAFISCAL)", instituicao: "CONAFISCAL", data: "Out 2018", grupo: "fiscal",
@@ -77,10 +81,24 @@ const CERTIFICADOS = [
     imagem: "certificados/auditoria-digital.jpg" },
   { titulo: "eSocial, EFD-Reinf e DCTFWeb", instituicao: "Socion Treinamento e Desenvolvimento", data: "Mai 2018", grupo: "fiscal",
     imagem: "certificados/esocial-reinf-dctfweb.jpg" },
+  { titulo: "Importação própria, por conta e ordem e por encomenda (8h)", instituicao: "SINDICONT Caçador · CRCSC", data: "Jul 2017", grupo: "fiscal",
+    imagem: "certificados/importacao-icms-sindcont.jpg" },
 
   // ---- Outros ----
   { titulo: "Startup Weekend Videira", instituicao: "Techstars · Sebrae", data: "Jun 2022", grupo: "outros",
     imagem: "certificados/startup-weekend-videira.jpg" },
+  { titulo: "Operador de Drones (12h)", instituicao: "GAEP Ensino", data: "Out 2025", grupo: "outros",
+    imagem: "certificados/operador-drones.jpg" },
+  { titulo: "Instrumentos de Renda Variável, Renda Fixa e Derivativos (10h)", instituicao: "ANBIMA", data: "Mai 2020", grupo: "outros",
+    imagem: "certificados/anbima-renda-fixa-variavel.jpg",
+    link: "https://anbima.atenalms.com.br/?AT=4D402D3A2205B1BF998CC0710637" },
+  { titulo: "Trilha Mercado Financeiro de A a Z (5h)", instituicao: "ANBIMA", data: "Abr 2020", grupo: "outros",
+    imagem: "certificados/anbima-mercado-financeiro.jpg",
+    link: "https://anbima.atenalms.com.br/?AT=4D402D3A2205B3F1D0C08D794B305B6654B095C7" },
+  { titulo: "Seminário de Liderança e Gestão de Negócios do Oeste de SC", instituicao: "UNOESC", data: "Mai 2012", grupo: "outros",
+    imagem: "certificados/unoesc-seminario-lideranca.jpg" },
+  { titulo: "Aprendizagem Industrial em Assistente Administrativo (1.600h)", instituicao: "SENAI/SC", data: "Dez 2011", grupo: "outros",
+    imagem: "certificados/senai-assistente-administrativo.jpg" },
 ];
 
 const GRUPOS = {
