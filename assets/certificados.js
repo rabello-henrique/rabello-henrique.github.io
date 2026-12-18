@@ -1,7 +1,7 @@
 /*
   Lista de certificados.
   Para adicionar um, copie uma linha e preencha os campos:
-    titulo, instituicao, data, grupo ("bi" | "dados" | "automacao" | "fiscal" | "outros"),
+    titulo, instituicao, data, grupo ("bi" | "dados" | "automacao" | "mlf" | "fiscal" | "outros"),
     destaque (true = aparece em cartão no topo),
     imagem (opcional: caminho na pasta certificados/, sem o "-thumb"),
     link   (opcional: página oficial de verificação),
@@ -66,6 +66,26 @@ const CERTIFICADOS = [
   { titulo: "Automação Residencial com Home Assistant", instituicao: "LNPBR", data: "Dez 2025", grupo: "automacao",
     imagem: "certificados/home-assistant.jpg" },
 
+  // ---- Treinamentos internos MLF ----
+  { titulo: "Power BI CI/CD (1h)", instituicao: "MLF Soluções Tecnológicas", data: "2026", grupo: "mlf",
+    imagem: "certificados/mlf-power-bi-ci-cd.jpg" },
+  { titulo: "Workshop IA: Fundamentos (4h)", instituicao: "MLF Soluções Tecnológicas", data: "Jan 2026", grupo: "mlf",
+    imagem: "certificados/mlf-ia-fundamentos.jpg" },
+  { titulo: "Workshop Copilot 365 (16h)", instituicao: "MLF Soluções Tecnológicas", data: "Nov 2025", grupo: "mlf",
+    imagem: "certificados/mlf-copilot-365.jpg" },
+  { titulo: "Analista BI MLF (100h)", instituicao: "MLF Soluções Tecnológicas", data: "Dez 2024", grupo: "mlf",
+    imagem: "certificados/mlf-analista-bi.jpg" },
+  { titulo: "Power Automate: Módulo I (24h)", instituicao: "MLF Soluções Tecnológicas", data: "Dez 2024", grupo: "mlf",
+    imagem: "certificados/mlf-power-automate-1.jpg" },
+  { titulo: "Desenvolvedor MLF (60h)", instituicao: "MLF Soluções Tecnológicas", data: "Dez 2023", grupo: "mlf",
+    imagem: "certificados/mlf-desenvolvedor.jpg" },
+  { titulo: "VBA SAP Scripting (24h)", instituicao: "MLF Soluções Tecnológicas", data: "Jun 2023", grupo: "mlf",
+    imagem: "certificados/mlf-vba-sap-scripting.jpg" },
+  { titulo: "Analista BI Case (32h)", instituicao: "MLF Soluções Tecnológicas", data: "Nov 2022", grupo: "mlf",
+    imagem: "certificados/mlf-analista-bi-case.jpg" },
+  { titulo: "Power BI: Módulo II (24h)", instituicao: "MLF Soluções Tecnológicas", data: "Dez 2021", grupo: "mlf",
+    imagem: "certificados/mlf-power-bi-2.jpg" },
+
   // ---- Fiscal ----
   { titulo: "MBA em Gestão Fiscal e Tributária (410h)", instituicao: "CONFEB / Live University", data: "2019", grupo: "fiscal",
     imagem: "certificados/mba-gestao-fiscal-confeb.jpg" },
@@ -105,6 +125,7 @@ const GRUPOS = {
   dados: "Engenharia e Ciência de Dados",
   bi: "Business Intelligence",
   automacao: "Automação e ferramentas",
+  mlf: "Treinamentos internos · MLF",
   fiscal: "Formação fiscal (carreira anterior)",
   outros: "Outros",
 };
